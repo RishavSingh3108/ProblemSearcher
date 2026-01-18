@@ -36,6 +36,7 @@ Forgot the question name of a particular website? No worries! Go to our website,
     pip install --user beautifulsoup4 selenium
     ```
     or
+   
     python -m pip install --user beautifulsoup4 selenium
 
 
@@ -45,7 +46,7 @@ Forgot the question name of a particular website? No worries! Go to our website,
     pip install --global beautifulsoup4 selenium
     ```
 
-3. **Hosting the backend locally:**
+4. **Hosting the backend locally:**
 
     Navigate to `Website/Backend`:
 
@@ -55,7 +56,7 @@ Forgot the question name of a particular website? No worries! Go to our website,
     node server.js
     ```
 
-4. **Hosting the frontend locally:**
+5. **Hosting the frontend locally:**
 
     Navigate to `Website/Frontend/my_app/`:
 

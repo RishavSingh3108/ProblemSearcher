@@ -18,7 +18,7 @@ Forgot the question name of a particular website? No worries! Go to our website,
 1. **Clone the repository:**
 
     ```bash
-    git clone https://github.com/Saurabh2404/ProblemSearcher.git
+    git clone https://github.com/RishavSingh3108/ProblemSearcher.git
     
 
 2. **Install dependencies:**

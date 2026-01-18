@@ -1,0 +1,25 @@
+{
+  "name": "problemsearcher",
+  "version": "1.0.0",
+  "description": "Forgot the question name of a particular website? No worries! Go to our website, search for your questions by entering relevant keywords, and hit search. You can also select the platform you want to stick to.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RishavSingh3108/Portfolio.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/RishavSingh3108/Portfolio/issues"
+  },
+  "homepage": "https://github.com/RishavSingh3108/Portfolio#readme",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.2.1"
+  }
+}
